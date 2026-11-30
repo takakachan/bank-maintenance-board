@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:18:02.161292+09:00",
+ "updated": "2026-11-30T11:33:11.053194+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -361,6 +361,19 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026.11.30 システムメンテナンスに伴う、サービス停止のお知らせ（12月7日（月）0:00～7:00）",
+     "url": "https://www.aeonbank.co.jp/news/2026/1130_01/",
+     "date": "2026-12-07",
+     "posted_date": "2026-11-30",
+     "event_date": "2026-12-07",
+     "services": [
+      "アプリ",
+      "投信",
+      "カード"
+     ],
+     "period": "2026年12月7日（月）0:00～7：00"
+    },
+    {
      "title": "2026.11.24 【重要】2026年11月～12月初旬のiDeCoのお手続きおよびオンラインサービス休止のお知らせ",
      "url": "https://www.aeonbank.co.jp/news/2026/1124_01/",
      "date": "2026-11-25",
@@ -374,15 +387,15 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 40,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 41,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list",
      "none"
     ],
-    "latest_seen": "2026-11-25",
+    "latest_seen": "2026-12-07",
     "sources": [
      {
       "url": "https://www.aeonbank.co.jp/maintenance/",
@@ -393,7 +406,7 @@
      {
       "url": "https://www.aeonbank.co.jp/news/",
       "ok": true,
-      "raw": 40,
+      "raw": 41,
       "parser": "link_list"
      }
     ]
@@ -472,24 +485,11 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "2026年11月19日 システムメンテナンスに伴う一部サービスの利用停止について",
-     "url": "https://www.okb.co.jp/archive/2026/20261119-03.html",
-     "date": "2026-11-19",
-     "posted_date": "2026-11-19",
-     "event_date": null,
-     "services": [
-      "ATM",
-      "振込",
-      "アプリ"
-     ]
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
-    "raw_count": 2,
-    "kept_count": 1,
+    "status": "all_past",
+    "raw_count": 1,
+    "kept_count": 0,
     "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
@@ -500,7 +500,7 @@
      {
       "url": "https://www.okb.co.jp/",
       "ok": true,
-      "raw": 2,
+      "raw": 1,
       "parser": "link_list"
      }
     ]
@@ -626,15 +626,15 @@
    "fetch_ok": true,
    "items": [],
    "diag": {
-    "status": "all_past",
-    "raw_count": 1,
+    "status": "no_notice",
+    "raw_count": 0,
     "kept_count": 0,
-    "dropped_past": 1,
+    "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
-     "link_list"
+     "none"
     ],
-    "latest_seen": "2026-11-23",
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.meigin.com/kojin/bankstage/news/",
@@ -645,8 +645,8 @@
      {
       "url": "https://www.meigin.com/",
       "ok": true,
-      "raw": 1,
-      "parser": "link_list"
+      "raw": 0,
+      "parser": "none"
      }
     ]
    }
@@ -701,22 +701,43 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "2026/11/30 メンテナンス 【三十三銀行アプリ】普通預金口座開設等における本人確認サービスのメンテナンス実施について",
+     "url": "https://www.33bank.co.jp/news/oshirase20261130_2.html",
+     "date": "2026-12-04",
+     "posted_date": "2026-11-30",
+     "event_date": "2026-12-04",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月4日（金）2:00 ～ 3:00"
+    },
+    {
+     "title": "2026/11/30 メンテナンス 「来店予約サービス」のシステムメンテナンスに伴うサービスの休止について",
+     "url": "https://www.33bank.co.jp/news/oshirase20261130.html",
+     "date": "2026-12-03",
+     "posted_date": "2026-11-30",
+     "event_date": "2026-12-03",
+     "services": [],
+     "period": "２０２６年１２月３日（木） １７：００～１９：００"
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 3,
-    "kept_count": 0,
+    "status": "ok",
+    "raw_count": 5,
+    "kept_count": 2,
     "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-09-07",
+    "latest_seen": "2026-12-04",
     "sources": [
      {
       "url": "https://www.33bank.co.jp/",
       "ok": true,
-      "raw": 3,
+      "raw": 5,
       "parser": "link_list"
      }
     ]
