@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:33:11.053194+09:00",
+ "updated": "2026-12-01T06:47:11.902138+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -372,24 +372,13 @@
       "カード"
      ],
      "period": "2026年12月7日（月）0:00～7：00"
-    },
-    {
-     "title": "2026.11.24 【重要】2026年11月～12月初旬のiDeCoのお手続きおよびオンラインサービス休止のお知らせ",
-     "url": "https://www.aeonbank.co.jp/news/2026/1124_01/",
-     "date": "2026-11-25",
-     "posted_date": "2026-11-24",
-     "event_date": "2026-11-25",
-     "services": [
-      "アプリ"
-     ],
-     "period": "2026年11月25日（水）～2026年11月30日（月）12:00"
     }
    ],
    "diag": {
     "status": "ok",
     "raw_count": 41,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list",
@@ -597,7 +586,7 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 7,
+    "raw_count": 6,
     "kept_count": 1,
     "dropped_past": 4,
     "dropped_undated": 0,
@@ -609,7 +598,7 @@
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
       "ok": true,
-      "raw": 7,
+      "raw": 6,
       "parser": "link_list"
      }
     ]
@@ -831,20 +820,32 @@
    "regular": "インターネット支店：毎月第2・第3日曜 23:00–翌7:00",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "【重要】個人WEB口座開設サービス より安全な本人確認方法への変更およびシステムメンテナンスのお知らせ",
+     "url": "https://www.chibabank.co.jp/notices/notices20261130_01",
+     "date": "2026-12-18",
+     "posted_date": "2026-11-30",
+     "event_date": "2026-12-18",
+     "services": [],
+     "period": "2026年12月18日（金） 3：00～6：00"
+    }
+   ],
    "diag": {
-    "status": "no_notice",
-    "raw_count": 0,
-    "kept_count": 0,
+    "status": "ok",
+    "raw_count": 1,
+    "kept_count": 1,
     "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [],
-    "latest_seen": null,
+    "parsers": [
+     "sitemap"
+    ],
+    "latest_seen": "2026-12-18",
     "sources": [
      {
       "url": "https://www.chibabank.co.jp/sitemap/www.chibabank.co.jp/sitemap_notices_0.xml",
       "ok": true,
-      "raw": 0,
+      "raw": 1,
       "parser": "sitemap"
      }
     ]
@@ -1074,7 +1075,7 @@
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-11-22",
+    "latest_seen": "2026-11-30",
     "sources": [
      {
       "url": "https://www.fukuibank.co.jp/info/",
