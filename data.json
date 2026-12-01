@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:47:11.902138+09:00",
+ "updated": "2026-12-01T18:47:21.228779+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -106,22 +106,34 @@
    "regular": "夜間（23:55前後–翌朝）に振込・アプリの休止が入ることが多い",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "「ゆうちょレコ」システムメンテナンスのお知らせ",
+     "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002522.html",
+     "date": "2026-12-03",
+     "posted_date": null,
+     "event_date": "2026-12-03",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月3日（木）15:00～17:00"
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 36,
-    "kept_count": 0,
-    "dropped_past": 5,
+    "status": "ok",
+    "raw_count": 37,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-11-16",
+    "latest_seen": "2026-12-03",
     "sources": [
      {
       "url": "https://www.jp-bank.japanpost.jp/news/2026/news_2026.html",
       "ok": true,
-      "raw": 36,
+      "raw": 37,
       "parser": "link_list"
      }
     ]
@@ -376,7 +388,7 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 41,
+    "raw_count": 40,
     "kept_count": 1,
     "dropped_past": 4,
     "dropped_undated": 0,
@@ -395,7 +407,7 @@
      {
       "url": "https://www.aeonbank.co.jp/news/",
       "ok": true,
-      "raw": 41,
+      "raw": 40,
       "parser": "link_list"
      }
     ]
@@ -474,17 +486,31 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "2026年12月01日 システムメンテナンスによるサービス一時休止について",
+     "url": "https://www.okb.co.jp/archive/2026/20261201-04.html",
+     "date": "2026-12-05",
+     "posted_date": "2026-12-01",
+     "event_date": "2026-12-05",
+     "services": [
+      "ATM",
+      "振込",
+      "アプリ"
+     ],
+     "period": "２０２６年１２月５日（土）２３時から１２月６日（日）２３時"
+    }
+   ],
    "diag": {
-    "status": "all_past",
+    "status": "ok",
     "raw_count": 1,
-    "kept_count": 0,
-    "dropped_past": 1,
+    "kept_count": 1,
+    "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-11-20",
+    "latest_seen": "2026-12-05",
     "sources": [
      {
       "url": "https://www.okb.co.jp/",
@@ -573,6 +599,14 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026年12月01日 お知らせ 電子交付サービスにおけるメンテナンス実施について",
+     "url": "https://www.aichibank.co.jp/important_infomation/details/261201.html",
+     "date": "2026-12-01",
+     "posted_date": "2026-12-01",
+     "event_date": "2026-12-01",
+     "services": []
+    },
+    {
      "title": "2026年11月06日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
      "url": "https://www.aichibank.co.jp/important_infomation/details/261106.html",
      "date": "2026-12-03",
@@ -586,9 +620,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 6,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 7,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -598,7 +632,7 @@
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
       "ok": true,
-      "raw": 6,
+      "raw": 7,
       "parser": "link_list"
      }
     ]
