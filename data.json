@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:19:05.031631+09:00",
+ "updated": "2026-12-03T01:39:24.298739+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -469,28 +469,40 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "コンビニ証明書受取サービスの一時停止について",
+     "url": "https://www.sevenbank.co.jp/support/info_notice129.html",
+     "date": "2026-12-03",
+     "posted_date": null,
+     "event_date": "2026-12-03",
+     "services": [
+      "アプリ",
+      "カード"
+     ]
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 14,
-    "kept_count": 0,
+    "status": "ok",
+    "raw_count": 16,
+    "kept_count": 1,
     "dropped_past": 4,
-    "dropped_undated": 1,
+    "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-07-15",
+    "latest_seen": "2026-12-03",
     "sources": [
      {
       "url": "https://www.sevenbank.co.jp/support/important.html",
       "ok": true,
-      "raw": 13,
+      "raw": 14,
       "parser": "link_list"
      },
      {
       "url": "https://www.sevenbank.co.jp/",
       "ok": true,
-      "raw": 1,
+      "raw": 2,
       "parser": "link_list"
      }
     ]
