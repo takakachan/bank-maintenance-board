@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:47:21.228779+09:00",
+ "updated": "2026-12-02T15:19:05.031631+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -108,6 +108,17 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "「JP BANK カード」および「ゆうちょデビット」お申し込みサイトのシステムメンテナンスのお知らせ",
+     "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002538.html",
+     "date": "2026-12-04",
+     "posted_date": null,
+     "event_date": "2026-12-04",
+     "services": [
+      "カード"
+     ],
+     "period": "2026年12月4日（金）1:00～6:00"
+    },
+    {
      "title": "「ゆうちょレコ」システムメンテナンスのお知らせ",
      "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002522.html",
      "date": "2026-12-03",
@@ -121,19 +132,19 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 37,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 38,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-03",
+    "latest_seen": "2026-12-04",
     "sources": [
      {
       "url": "https://www.jp-bank.japanpost.jp/news/2026/news_2026.html",
       "ok": true,
-      "raw": 37,
+      "raw": 38,
       "parser": "link_list"
      }
     ]
@@ -314,7 +325,7 @@
    "items": [],
    "diag": {
     "status": "all_past",
-    "raw_count": 51,
+    "raw_count": 52,
     "kept_count": 0,
     "dropped_past": 5,
     "dropped_undated": 0,
@@ -326,7 +337,7 @@
      {
       "url": "https://www.rakuten-bank.co.jp/info/2026/",
       "ok": true,
-      "raw": 51,
+      "raw": 52,
       "parser": "link_list"
      }
     ]
@@ -341,17 +352,29 @@
    "regular": "毎月第2土曜の翌日曜 0:00–7:00／カードローン：毎週月曜 1:00–5:00",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "ネット口座振替 メンテナンス日時 2026年12月4日（金）1：00 ～ 6：00",
+     "url": "https://www.jibunbank.co.jp/maintenance/",
+     "date": "2026-12-04",
+     "posted_date": null,
+     "event_date": "2026-12-04",
+     "services": [
+      "振込"
+     ],
+     "period": "2026年12月4日（金）1：00 ～ 6：00"
+    }
+   ],
    "diag": {
-    "status": "all_past",
+    "status": "ok",
     "raw_count": 3,
-    "kept_count": 0,
-    "dropped_past": 1,
+    "kept_count": 1,
+    "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
      "text_block"
     ],
-    "latest_seen": "2026-11-28",
+    "latest_seen": "2026-12-04",
     "sources": [
      {
       "url": "https://www.jibunbank.co.jp/maintenance/",
@@ -373,6 +396,19 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026.12.02 システムメンテナンスに伴う、サービス停止のお知らせ（12月14日（月）0:00～7:00）",
+     "url": "https://www.aeonbank.co.jp/news/2026/1202_01/",
+     "date": "2026-12-14",
+     "posted_date": "2026-12-02",
+     "event_date": "2026-12-14",
+     "services": [
+      "ATM",
+      "振込",
+      "アプリ"
+     ],
+     "period": "2026年12月14日（月）02:00～07:00"
+    },
+    {
      "title": "2026.11.30 システムメンテナンスに伴う、サービス停止のお知らせ（12月7日（月）0:00～7:00）",
      "url": "https://www.aeonbank.co.jp/news/2026/1130_01/",
      "date": "2026-12-07",
@@ -384,19 +420,30 @@
       "カード"
      ],
      "period": "2026年12月7日（月）0:00～7：00"
+    },
+    {
+     "title": "2026.12.02 システムメンテナンスに伴う、イオン銀行ATMにおける海外発行カードのお取引一時停止について",
+     "url": "https://www.aeonbank.co.jp/news/2026/1202_02/",
+     "date": "2026-12-15",
+     "posted_date": "2026-12-02",
+     "event_date": "2026-12-15",
+     "services": [
+      "ATM"
+     ],
+     "period": "2026年12月15日（火）23:45～2026年12月16日（水）4:00"
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 40,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 42,
+    "kept_count": 3,
+    "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list",
      "none"
     ],
-    "latest_seen": "2026-12-07",
+    "latest_seen": "2026-12-15",
     "sources": [
      {
       "url": "https://www.aeonbank.co.jp/maintenance/",
@@ -407,7 +454,7 @@
      {
       "url": "https://www.aeonbank.co.jp/news/",
       "ok": true,
-      "raw": 40,
+      "raw": 42,
       "parser": "link_list"
      }
     ]
@@ -599,14 +646,6 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "2026年12月01日 お知らせ 電子交付サービスにおけるメンテナンス実施について",
-     "url": "https://www.aichibank.co.jp/important_infomation/details/261201.html",
-     "date": "2026-12-01",
-     "posted_date": "2026-12-01",
-     "event_date": "2026-12-01",
-     "services": []
-    },
-    {
      "title": "2026年11月06日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
      "url": "https://www.aichibank.co.jp/important_infomation/details/261106.html",
      "date": "2026-12-03",
@@ -620,9 +659,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 7,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "raw_count": 6,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -632,7 +671,7 @@
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
       "ok": true,
-      "raw": 7,
+      "raw": 6,
       "parser": "link_list"
      }
     ]
@@ -813,6 +852,15 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "反復利用型マイカーローンの極度額変更の申込一時停止のお知らせ",
+     "url": "https://www.shizuokabank.co.jp/notice/detail/20261202_RuJ/",
+     "date": "2026-12-16",
+     "posted_date": "2026-12-02",
+     "event_date": "2026-12-16",
+     "services": [],
+     "period": "2026年12月16日(水)17:00～2027年1月18日(月)10:00"
+    },
+    {
      "title": "ATMなどのオンラインサービスの一時休止のお知らせ",
      "url": "https://www.shizuokabank.co.jp/notice/detail/20261102_nKF/",
      "date": "2026-12-31",
@@ -827,9 +875,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 6,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 7,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "json"
@@ -839,7 +887,7 @@
      {
       "url": "https://www.shizuokabank.co.jp/common/components/info.json",
       "ok": true,
-      "raw": 6,
+      "raw": 7,
       "parser": "json"
      }
     ]
@@ -856,6 +904,15 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "【重要】個人WEB口座開設サービス システムメンテナンスのお知らせ（12月4日実施）",
+     "url": "https://www.chibabank.co.jp/notices/notices20261201_01",
+     "date": "2026-12-04",
+     "posted_date": "2026-12-01",
+     "event_date": "2026-12-04",
+     "services": [],
+     "period": "2026年12月4日（金） 2：00～6：00"
+    },
+    {
      "title": "【重要】個人WEB口座開設サービス より安全な本人確認方法への変更およびシステムメンテナンスのお知らせ",
      "url": "https://www.chibabank.co.jp/notices/notices20261130_01",
      "date": "2026-12-18",
@@ -867,8 +924,8 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 1,
-    "kept_count": 1,
+    "raw_count": 2,
+    "kept_count": 2,
     "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
@@ -879,7 +936,7 @@
      {
       "url": "https://www.chibabank.co.jp/sitemap/www.chibabank.co.jp/sitemap_notices_0.xml",
       "ok": true,
-      "raw": 1,
+      "raw": 2,
       "parser": "sitemap"
      }
     ]
