@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:39:24.298739+09:00",
+ "updated": "2026-12-03T19:49:21.096703+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -117,24 +117,13 @@
       "カード"
      ],
      "period": "2026年12月4日（金）1:00～6:00"
-    },
-    {
-     "title": "「ゆうちょレコ」システムメンテナンスのお知らせ",
-     "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002522.html",
-     "date": "2026-12-03",
-     "posted_date": null,
-     "event_date": "2026-12-03",
-     "services": [
-      "アプリ"
-     ],
-     "period": "2026年12月3日（木）15:00～17:00"
     }
    ],
    "diag": {
     "status": "ok",
     "raw_count": 38,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -409,6 +398,15 @@
      "period": "2026年12月14日（月）02:00～07:00"
     },
     {
+     "title": "2026.12.03 システムメンテナンスに伴う、サービス停止のお知らせ（12月13日（日）21:30～12月14日（月）7:00）",
+     "url": "https://www.aeonbank.co.jp/news/2026/1203_01/",
+     "date": "2026-12-13",
+     "posted_date": "2026-12-03",
+     "event_date": "2026-12-13",
+     "services": [],
+     "period": "12月13日（日）21:30～12月14日（月）7:00"
+    },
+    {
      "title": "2026.11.30 システムメンテナンスに伴う、サービス停止のお知らせ（12月7日（月）0:00～7:00）",
      "url": "https://www.aeonbank.co.jp/news/2026/1130_01/",
      "date": "2026-12-07",
@@ -435,9 +433,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 42,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "raw_count": 43,
+    "kept_count": 4,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list",
@@ -454,7 +452,7 @@
      {
       "url": "https://www.aeonbank.co.jp/news/",
       "ok": true,
-      "raw": 42,
+      "raw": 43,
       "parser": "link_list"
      }
     ]
@@ -658,6 +656,17 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026年12月03日 臨時メンテナンスに伴うWeb口振サービスの休止について",
+     "url": "https://www.aichibank.co.jp/important_infomation/details/261203.html",
+     "date": "2026-12-04",
+     "posted_date": "2026-12-03",
+     "event_date": "2026-12-04",
+     "services": [
+      "振込"
+     ],
+     "period": "2026年12月4日（金）午前1時～午前6時 3"
+    },
+    {
      "title": "2026年11月06日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
      "url": "https://www.aichibank.co.jp/important_infomation/details/261106.html",
      "date": "2026-12-03",
@@ -671,19 +680,19 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 6,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 7,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-03",
+    "latest_seen": "2026-12-04",
     "sources": [
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
       "ok": true,
-      "raw": 6,
+      "raw": 7,
       "parser": "link_list"
      }
     ]
@@ -786,22 +795,13 @@
       "アプリ"
      ],
      "period": "2026年12月4日（金）2:00 ～ 3:00"
-    },
-    {
-     "title": "2026/11/30 メンテナンス 「来店予約サービス」のシステムメンテナンスに伴うサービスの休止について",
-     "url": "https://www.33bank.co.jp/news/oshirase20261130.html",
-     "date": "2026-12-03",
-     "posted_date": "2026-11-30",
-     "event_date": "2026-12-03",
-     "services": [],
-     "period": "２０２６年１２月３日（木） １７：００～１９：００"
     }
    ],
    "diag": {
     "status": "ok",
     "raw_count": 5,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -826,22 +826,34 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "【12/6】ホームページ利用休止のお知らせ",
+     "url": "https://www.hekishin.jp/news/files/20261203.pdf",
+     "date": "2026-12-06",
+     "posted_date": null,
+     "event_date": "2026-12-06",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026 年 12 月 6 日(日) AM 2：00 ～ AM 8：00"
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 14,
-    "kept_count": 0,
-    "dropped_past": 5,
+    "status": "ok",
+    "raw_count": 15,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": null,
+    "latest_seen": "2026-12-06",
     "sources": [
      {
       "url": "https://www.hekishin.jp/news/",
       "ok": true,
-      "raw": 9,
+      "raw": 10,
       "parser": "link_list"
      },
      {
@@ -993,17 +1005,29 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "2026年10月09日 フリーローン「おまとめ太郎」WEB完結サービス 定期メンテナンスのお知らせ",
+     "url": "https://www.gunmabank.co.jp/info/gbnotice/gbnotice20261009.html",
+     "date": "2026-12-04",
+     "posted_date": "2026-10-09",
+     "event_date": "2026-12-04",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月4日（金） 0:00 ～ 8:00"
+    }
+   ],
    "diag": {
-    "status": "all_past",
+    "status": "ok",
     "raw_count": 2,
-    "kept_count": 0,
-    "dropped_past": 2,
+    "kept_count": 1,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-10-09",
+    "latest_seen": "2026-12-04",
     "sources": [
      {
       "url": "https://www.gunmabank.co.jp/info/gbnotice/",
