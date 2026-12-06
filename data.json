@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:36:22.668347+09:00",
+ "updated": "2026-12-06T11:11:05.691821+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -782,29 +782,17 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "【12/6】ホームページ利用休止のお知らせ",
-     "url": "https://www.hekishin.jp/news/files/20261203.pdf",
-     "date": "2026-12-06",
-     "posted_date": null,
-     "event_date": "2026-12-06",
-     "services": [
-      "アプリ"
-     ],
-     "period": "2026 年 12 月 6 日(日) AM 2：00 ～ AM 8：00"
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
+    "status": "all_past",
     "raw_count": 15,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "kept_count": 0,
+    "dropped_past": 5,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-06",
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.hekishin.jp/news/",
