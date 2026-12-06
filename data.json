@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:11:05.691821+09:00",
+ "updated": "2026-12-07T02:33:02.645752+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -533,31 +533,17 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "2026年12月01日 システムメンテナンスによるサービス一時休止について",
-     "url": "https://www.okb.co.jp/archive/2026/20261201-04.html",
-     "date": "2026-12-05",
-     "posted_date": "2026-12-01",
-     "event_date": "2026-12-05",
-     "services": [
-      "ATM",
-      "振込",
-      "アプリ"
-     ],
-     "period": "２０２６年１２月５日（土）２３時から１２月６日（日）２３時"
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
+    "status": "all_past",
     "raw_count": 1,
-    "kept_count": 1,
-    "dropped_past": 0,
+    "kept_count": 0,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-05",
+    "latest_seen": "2026-12-01",
     "sources": [
      {
       "url": "https://www.okb.co.jp/",
@@ -1083,7 +1069,7 @@
       "アプリ",
       "カード"
      ],
-     "period": "2026 年 12 月 30 日（水）21 時～2027 年1 月 3 日（日）7 時"
+     "period": "2026 年 12 月 30 日（水）21 時～2027 年 1 月 3 日（日）7 時"
     },
     {
      "title": "2026/8/17 お知らせ システムメンテナンスに伴うお振込の取扱いについて",
