@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:33:02.645752+09:00",
+ "updated": "2026-12-07T11:22:13.193497+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -349,7 +349,6 @@
      "posted_date": null,
      "event_date": "2026-12-12",
      "services": [
-      "ATM",
       "振込",
       "アプリ"
      ],
@@ -387,7 +386,7 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "2026.12.02 システムメンテナンスに伴う、サービス停止のお知らせ（12月14日（月）0:00～7:00）",
+     "title": "2026.12.02 システムメンテナンスに伴う、サービス停止のお知らせ（12月14日（月）1:30～7:00）",
      "url": "https://www.aeonbank.co.jp/news/2026/1202_01/",
      "date": "2026-12-14",
      "posted_date": "2026-12-02",
@@ -418,8 +417,7 @@
       "アプリ",
       "投信",
       "カード"
-     ],
-     "period": "2026年12月7日（月）0:00～7：00"
+     ]
     },
     {
      "title": "2026.12.02 システムメンテナンスに伴う、イオン銀行ATMにおける海外発行カードのお取引一時停止について",
@@ -632,32 +630,32 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "2026年11月06日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
-     "url": "https://www.aichibank.co.jp/important_infomation/details/261106.html",
-     "date": "2026-12-04",
-     "posted_date": "2026-11-06",
-     "event_date": "2026-12-04",
+     "title": "2026年12月07日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
+     "url": "https://www.aichibank.co.jp/important_infomation/details/261207.html",
+     "date": "2026-12-08",
+     "posted_date": "2026-12-07",
+     "event_date": "2026-12-08",
      "services": [
       "ATM"
      ],
-     "period": "2026年12月4日（金）15時～2026年12月7日（月）8時"
+     "period": "2026年12月8日（火）18時～2026年12月9日（水）8時"
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 6,
+    "raw_count": 7,
     "kept_count": 1,
     "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-04",
+    "latest_seen": "2026-12-08",
     "sources": [
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
       "ok": true,
-      "raw": 6,
+      "raw": 7,
       "parser": "link_list"
      }
     ]
@@ -738,22 +736,34 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "2026/12/07 メンテナンス 【三十三銀行アプリ】普通預金口座開設等における本人確認サービスのメンテナンス実施について",
+     "url": "https://www.33bank.co.jp/news/oshirase20261207.html",
+     "date": "2026-12-12",
+     "posted_date": "2026-12-07",
+     "event_date": "2026-12-12",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月12日（土）3:00 ～ 5:00"
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 3,
-    "kept_count": 0,
+    "status": "ok",
+    "raw_count": 4,
+    "kept_count": 1,
     "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-09-07",
+    "latest_seen": "2026-12-12",
     "sources": [
      {
       "url": "https://www.33bank.co.jp/",
       "ok": true,
-      "raw": 3,
+      "raw": 4,
       "parser": "link_list"
      }
     ]
