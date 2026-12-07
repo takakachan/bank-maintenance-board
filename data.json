@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:22:13.193497+09:00",
+ "updated": "2026-12-08T07:16:43.205531+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -408,18 +408,6 @@
      "period": "12月13日（日）21:30～12月14日（月）7:00"
     },
     {
-     "title": "2026.11.30 システムメンテナンスに伴う、サービス停止のお知らせ（12月7日（月）0:00～7:00）",
-     "url": "https://www.aeonbank.co.jp/news/2026/1130_01/",
-     "date": "2026-12-07",
-     "posted_date": "2026-11-30",
-     "event_date": "2026-12-07",
-     "services": [
-      "アプリ",
-      "投信",
-      "カード"
-     ]
-    },
-    {
      "title": "2026.12.02 システムメンテナンスに伴う、イオン銀行ATMにおける海外発行カードのお取引一時停止について",
      "url": "https://www.aeonbank.co.jp/news/2026/1202_02/",
      "date": "2026-12-15",
@@ -434,8 +422,8 @@
    "diag": {
     "status": "ok",
     "raw_count": 43,
-    "kept_count": 4,
-    "dropped_past": 1,
+    "kept_count": 3,
+    "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list",
