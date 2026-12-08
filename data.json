@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:16:43.205531+09:00",
+ "updated": "2026-12-08T16:01:10.926778+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -9,24 +9,22 @@
    "official": "https://www.mizuhobank.co.jp/oshirase/maintenance_personal.html",
    "regular": "臨時メンテナンスはお知らせページで随時告知",
    "note": null,
-   "fetch_ok": true,
+   "fetch_ok": false,
    "items": [],
    "diag": {
-    "status": "all_past",
-    "raw_count": 2,
+    "status": "fetch_failed",
+    "raw_count": 0,
     "kept_count": 0,
-    "dropped_past": 2,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list"
-    ],
-    "latest_seen": "2026-03-15",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.mizuhobank.co.jp/direct/info/index.html",
-      "ok": true,
-      "raw": 2,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      },
      {
       "url": "https://www.mizuhobank.co.jp/oshirase/maintenance_personal.html",
@@ -147,36 +145,22 @@
    "official": "https://www.resonabank.co.jp/direct/service/",
    "regular": "マイゲート・アプリ：毎月第1月曜 2:00–6:00／第2土曜 23:00–翌日曜 6:00",
    "note": null,
-   "fetch_ok": true,
-   "items": [
-    {
-     "title": "2027年5月3日23時から翌日17時までの各種オンラインサービス臨時休止について",
-     "url": "https://www.resonabank.co.jp/kojin/oshirase/2026/detail/202705_kyushi/",
-     "date": "2027-05-03",
-     "posted_date": "2027-05-03",
-     "event_date": "2027-05-03",
-     "services": [
-      "アプリ"
-     ],
-     "period": "2027年5月3日(月祝)23時から2027年5月4日(火祝)17時"
-    }
-   ],
+   "fetch_ok": false,
+   "items": [],
    "diag": {
-    "status": "ok",
-    "raw_count": 13,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "status": "fetch_failed",
+    "raw_count": 0,
+    "kept_count": 0,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list"
-    ],
-    "latest_seen": "2027-05-03",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.resonabank.co.jp/kojin/oshirase/",
-      "ok": true,
-      "raw": 13,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      }
     ]
    }
@@ -189,36 +173,22 @@
    "official": "https://www.saitamaresona.co.jp/kojin/oshirase/",
    "regular": "マイゲート・アプリ：毎月第1月曜 2:00–6:00／第2土曜 23:00–翌日曜 6:00",
    "note": null,
-   "fetch_ok": true,
-   "items": [
-    {
-     "title": "2027年5月3日23時から翌日17時までの各種オンラインサービス臨時休止について",
-     "url": "https://www.resonabank.co.jp/kojin/oshirase/2026/detail/202705_kyushi/",
-     "date": "2027-05-03",
-     "posted_date": "2027-05-03",
-     "event_date": "2027-05-03",
-     "services": [
-      "アプリ"
-     ],
-     "period": "2027年5月3日(月祝)23時から2027年5月4日(火祝)17時"
-    }
-   ],
+   "fetch_ok": false,
+   "items": [],
    "diag": {
-    "status": "ok",
-    "raw_count": 8,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "status": "fetch_failed",
+    "raw_count": 0,
+    "kept_count": 0,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list"
-    ],
-    "latest_seen": "2027-05-03",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.saitamaresona.co.jp/kojin/oshirase/",
-      "ok": true,
-      "raw": 8,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      }
     ]
    }
@@ -281,22 +251,34 @@
    "regular": "1・4・7・10月の最終火曜 1:00–6:00（全体）／日曜未明に一部機能停止あり",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "FXサービスの停止のお知らせ（12月12日）",
+     "url": "https://www.paypay-bank.co.jp/news/2026/1208.html",
+     "date": "2026-12-12",
+     "posted_date": null,
+     "event_date": "2026-12-12",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月12日（土曜日）11時～18時"
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 3,
-    "kept_count": 0,
+    "status": "ok",
+    "raw_count": 4,
+    "kept_count": 1,
     "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-11-18",
+    "latest_seen": "2026-12-12",
     "sources": [
      {
       "url": "https://www.paypay-bank.co.jp/news/index.html",
       "ok": true,
-      "raw": 3,
+      "raw": 4,
       "parser": "link_list"
      }
     ]
@@ -349,6 +331,7 @@
      "posted_date": null,
      "event_date": "2026-12-12",
      "services": [
+      "ATM",
       "振込",
       "アプリ"
      ],
@@ -383,65 +366,28 @@
    "official": "https://www.aeonbank.co.jp/maintenance/",
    "regular": "",
    "note": null,
-   "fetch_ok": true,
-   "items": [
-    {
-     "title": "2026.12.02 システムメンテナンスに伴う、サービス停止のお知らせ（12月14日（月）1:30～7:00）",
-     "url": "https://www.aeonbank.co.jp/news/2026/1202_01/",
-     "date": "2026-12-14",
-     "posted_date": "2026-12-02",
-     "event_date": "2026-12-14",
-     "services": [
-      "ATM",
-      "振込",
-      "アプリ"
-     ],
-     "period": "2026年12月14日（月）02:00～07:00"
-    },
-    {
-     "title": "2026.12.03 システムメンテナンスに伴う、サービス停止のお知らせ（12月13日（日）21:30～12月14日（月）7:00）",
-     "url": "https://www.aeonbank.co.jp/news/2026/1203_01/",
-     "date": "2026-12-13",
-     "posted_date": "2026-12-03",
-     "event_date": "2026-12-13",
-     "services": [],
-     "period": "12月13日（日）21:30～12月14日（月）7:00"
-    },
-    {
-     "title": "2026.12.02 システムメンテナンスに伴う、イオン銀行ATMにおける海外発行カードのお取引一時停止について",
-     "url": "https://www.aeonbank.co.jp/news/2026/1202_02/",
-     "date": "2026-12-15",
-     "posted_date": "2026-12-02",
-     "event_date": "2026-12-15",
-     "services": [
-      "ATM"
-     ],
-     "period": "2026年12月15日（火）23:45～2026年12月16日（水）4:00"
-    }
-   ],
+   "fetch_ok": false,
+   "items": [],
    "diag": {
-    "status": "ok",
-    "raw_count": 43,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "status": "fetch_failed",
+    "raw_count": 0,
+    "kept_count": 0,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list",
-     "none"
-    ],
-    "latest_seen": "2026-12-15",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.aeonbank.co.jp/maintenance/",
-      "ok": true,
+      "ok": false,
       "raw": 0,
-      "parser": "none"
+      "parser": "fetch_failed"
      },
      {
       "url": "https://www.aeonbank.co.jp/news/",
-      "ok": true,
-      "raw": 43,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      }
     ]
    }
@@ -454,30 +400,28 @@
    "official": "https://www.sevenbank.co.jp/support/important.html",
    "regular": "",
    "note": null,
-   "fetch_ok": true,
+   "fetch_ok": false,
    "items": [],
    "diag": {
-    "status": "all_past",
-    "raw_count": 16,
+    "status": "fetch_failed",
+    "raw_count": 0,
     "kept_count": 0,
-    "dropped_past": 5,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list"
-    ],
-    "latest_seen": "2026-07-15",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.sevenbank.co.jp/support/important.html",
-      "ok": true,
-      "raw": 14,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      },
      {
       "url": "https://www.sevenbank.co.jp/",
-      "ok": true,
-      "raw": 2,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      }
     ]
    }
@@ -801,45 +745,21 @@
    "official": "https://www.shizuokabank.co.jp/notice/",
    "regular": "しずぎんダイレクト・アプリ：毎月第1・第3月曜 2:00–6:00",
    "note": null,
-   "fetch_ok": true,
-   "items": [
-    {
-     "title": "反復利用型マイカーローンの極度額変更の申込一時停止のお知らせ",
-     "url": "https://www.shizuokabank.co.jp/notice/detail/20261202_RuJ/",
-     "date": "2026-12-16",
-     "posted_date": "2026-12-02",
-     "event_date": "2026-12-16",
-     "services": [],
-     "period": "2026年12月16日(水)17:00～2027年1月18日(月)10:00"
-    },
-    {
-     "title": "ATMなどのオンラインサービスの一時休止のお知らせ",
-     "url": "https://www.shizuokabank.co.jp/notice/detail/20261102_nKF/",
-     "date": "2026-12-31",
-     "posted_date": "2026-11-02",
-     "event_date": "2026-12-31",
-     "services": [
-      "ATM",
-      "アプリ"
-     ],
-     "period": "2026年12月31日（木）21：00～2027年1月2日（土）8：00"
-    }
-   ],
+   "fetch_ok": false,
+   "items": [],
    "diag": {
-    "status": "ok",
-    "raw_count": 7,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "status": "fetch_failed",
+    "raw_count": 0,
+    "kept_count": 0,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "json"
-    ],
-    "latest_seen": "2026-12-31",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.shizuokabank.co.jp/common/components/info.json",
-      "ok": true,
-      "raw": 7,
+      "ok": false,
+      "raw": 0,
       "parser": "json"
      }
     ]
@@ -934,24 +854,22 @@
    "official": "https://www.gunmabank.co.jp/info/gbnotice/",
    "regular": "",
    "note": null,
-   "fetch_ok": true,
+   "fetch_ok": false,
    "items": [],
    "diag": {
-    "status": "all_past",
-    "raw_count": 2,
+    "status": "fetch_failed",
+    "raw_count": 0,
     "kept_count": 0,
-    "dropped_past": 2,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list"
-    ],
-    "latest_seen": "2026-10-09",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.gunmabank.co.jp/info/gbnotice/",
-      "ok": true,
-      "raw": 2,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      }
     ]
    }
@@ -1139,48 +1057,22 @@
    "official": "https://www.fukuokabank.co.jp/announcement/important/",
    "regular": "",
    "note": null,
-   "fetch_ok": true,
-   "items": [
-    {
-     "title": "新システム移行に伴う各種サービス休止のお知らせ",
-     "url": "https://www.fukuokabank.co.jp/announcement/important/y2026/service-suspension_4.html",
-     "date": "2026-12-30",
-     "posted_date": null,
-     "event_date": "2026-12-30",
-     "services": [
-      "ATM",
-      "振込",
-      "アプリ"
-     ],
-     "period": "2026年12月30日から2027年1月4日"
-    },
-    {
-     "title": "他行宛振込の即時入金停止のお知らせ",
-     "url": "https://www.fukuokabank.co.jp/announcement/important/y2026/service-suspension_3.html",
-     "date": "2027-09-19",
-     "posted_date": null,
-     "event_date": "2027-09-19",
-     "services": [
-      "振込"
-     ]
-    }
-   ],
+   "fetch_ok": false,
+   "items": [],
    "diag": {
-    "status": "ok",
-    "raw_count": 3,
-    "kept_count": 2,
-    "dropped_past": 1,
+    "status": "fetch_failed",
+    "raw_count": 0,
+    "kept_count": 0,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list"
-    ],
-    "latest_seen": "2027-09-19",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.fukuokabank.co.jp/announcement/important/",
-      "ok": true,
-      "raw": 3,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      }
     ]
    }
