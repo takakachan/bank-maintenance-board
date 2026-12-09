@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:01:02.044820+09:00",
+ "updated": "2026-12-09T14:23:50.694518+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -117,13 +117,24 @@
       "振込"
      ],
      "period": "2027年1月8日（金）15時から2027年1月12日（火）8時30分"
+    },
+    {
+     "title": "「ゆうちょ通帳アプリ」システムメンテナンスのお知らせ",
+     "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002539.html",
+     "date": "2026-12-12",
+     "posted_date": null,
+     "event_date": "2026-12-12",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月12日（土）0:00 ～ 12月13日（日）18:59"
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 39,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 40,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -133,7 +144,7 @@
      {
       "url": "https://www.jp-bank.japanpost.jp/news/2026/news_2026.html",
       "ok": true,
-      "raw": 39,
+      "raw": 40,
       "parser": "link_list"
      }
     ]
@@ -399,6 +410,17 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026.12.09 システムメンテナンスに伴う、イオン銀行カードローンお申込みサービス停止のお知らせ（12月14日（月））",
+     "url": "https://www.aeonbank.co.jp/news/2026/1207_01/",
+     "date": "2026-12-14",
+     "posted_date": "2026-12-09",
+     "event_date": "2026-12-14",
+     "services": [
+      "カード"
+     ],
+     "period": "2026年12月14日（月）00:00～07:00"
+    },
+    {
      "title": "2026.12.02 システムメンテナンスに伴う、サービス停止のお知らせ（12月14日（月）1:30～7:00）",
      "url": "https://www.aeonbank.co.jp/news/2026/1202_01/",
      "date": "2026-12-14",
@@ -434,9 +456,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 43,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "raw_count": 44,
+    "kept_count": 4,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list",
@@ -453,7 +475,7 @@
      {
       "url": "https://www.aeonbank.co.jp/news/",
       "ok": true,
-      "raw": 43,
+      "raw": 44,
       "parser": "link_list"
      }
     ]
@@ -633,13 +655,13 @@
     {
      "title": "2026年12月07日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
      "url": "https://www.aichibank.co.jp/important_infomation/details/261207.html",
-     "date": "2026-12-08",
+     "date": "2026-12-10",
      "posted_date": "2026-12-07",
-     "event_date": "2026-12-08",
+     "event_date": "2026-12-10",
      "services": [
       "ATM"
      ],
-     "period": "2026年12月8日（火）18時～2026年12月9日（水）8時"
+     "period": "2026年12月10日（木）18時～2026年12月11日（金）8時"
     }
    ],
    "diag": {
@@ -651,7 +673,7 @@
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-08",
+    "latest_seen": "2026-12-10",
     "sources": [
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
