@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:10:37.113143+09:00",
+ "updated": "2026-12-11T19:49:36.520664+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -121,7 +121,7 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 41,
+    "raw_count": 42,
     "kept_count": 1,
     "dropped_past": 4,
     "dropped_undated": 0,
@@ -133,7 +133,7 @@
      {
       "url": "https://www.jp-bank.japanpost.jp/news/2026/news_2026.html",
       "ok": true,
-      "raw": 41,
+      "raw": 42,
       "parser": "link_list"
      }
     ]
@@ -334,13 +334,25 @@
       "カード"
      ],
      "period": "2026年12月21日（月） 午前3:00～午前5:00"
+    },
+    {
+     "title": "団信WEB申込・告知手続サービスのシステムメンテナンス（2026年12月10日～）のお知らせ",
+     "url": "https://www.rakuten-bank.co.jp/info/2026/261211-2.html",
+     "date": "2026-12-10",
+     "posted_date": null,
+     "event_date": "2026-12-10",
+     "services": [
+      "ATM",
+      "振込",
+      "アプリ"
+     ]
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 53,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 54,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -350,7 +362,7 @@
      {
       "url": "https://www.rakuten-bank.co.jp/info/2026/",
       "ok": true,
-      "raw": 53,
+      "raw": 54,
       "parser": "link_list"
      }
     ]
@@ -373,6 +385,7 @@
      "posted_date": null,
      "event_date": "2026-12-12",
      "services": [
+      "ATM",
       "振込",
       "アプリ"
      ],
@@ -655,6 +668,16 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026年12月11日 お知らせ 一部個人向けローンの夜間Webサービス休止について",
+     "url": "https://www.aichibank.co.jp/important_infomation/details/261211_02.html",
+     "date": "2026-12-11",
+     "posted_date": "2026-12-11",
+     "event_date": "2026-12-11",
+     "services": [
+      "アプリ"
+     ]
+    },
+    {
      "title": "2026年12月07日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
      "url": "https://www.aichibank.co.jp/important_infomation/details/261207.html",
      "date": "2026-12-11",
@@ -668,9 +691,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 7,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 8,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -680,7 +703,7 @@
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
       "ok": true,
-      "raw": 7,
+      "raw": 8,
       "parser": "link_list"
      }
     ]
@@ -695,17 +718,27 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "当行ホームページのメンテナンスに伴う一時停止のお知らせ 別ウィンドウでPDFを開きます",
+     "url": "https://www.meigin.com/important/files/20261211_oshirase.pdf",
+     "date": "2026-12-16",
+     "posted_date": null,
+     "event_date": "2026-12-16",
+     "services": [],
+     "period": "2026 年 12 月 16 日（水）21:00 ～ 2026 年 12 月 17 日（木）5:00"
+    }
+   ],
    "diag": {
-    "status": "no_notice",
-    "raw_count": 0,
-    "kept_count": 0,
+    "status": "ok",
+    "raw_count": 1,
+    "kept_count": 1,
     "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
-     "none"
+     "link_list"
     ],
-    "latest_seen": null,
+    "latest_seen": "2026-12-16",
     "sources": [
      {
       "url": "https://www.meigin.com/kojin/bankstage/news/",
@@ -716,8 +749,8 @@
      {
       "url": "https://www.meigin.com/",
       "ok": true,
-      "raw": 0,
-      "parser": "none"
+      "raw": 1,
+      "parser": "link_list"
      }
     ]
    }
@@ -732,6 +765,14 @@
    "note": null,
    "fetch_ok": true,
    "items": [
+    {
+     "title": "2026年12月11日 お知らせ 「百五多目的ローンWeb完結型」の夜間システムメンテナンスについて",
+     "url": "https://www.hyakugo.co.jp/whats_new/20261211_03.html",
+     "date": "2026-12-11",
+     "posted_date": "2026-12-11",
+     "event_date": "2026-12-11",
+     "services": []
+    },
     {
      "title": "2026年12月11日 お知らせ 「105スマホ投信」投信口座開設・投信取引機能の臨時停止について",
      "url": "https://www.hyakugo.co.jp/whats_new/20261211_01.html",
@@ -758,9 +799,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 15,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "raw_count": 17,
+    "kept_count": 3,
+    "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -770,7 +811,7 @@
      {
       "url": "https://www.hyakugo.co.jp/whats_new/",
       "ok": true,
-      "raw": 15,
+      "raw": 17,
       "parser": "link_list"
      }
     ]
@@ -786,6 +827,15 @@
    "note": null,
    "fetch_ok": true,
    "items": [
+    {
+     "title": "2026/12/11 メンテナンス ホームページのシステムメンテナンス実施について",
+     "url": "https://www.33bank.co.jp/news/oshirase20261211_2.html",
+     "date": "2026-12-16",
+     "posted_date": "2026-12-11",
+     "event_date": "2026-12-16",
+     "services": [],
+     "period": "2026年12月16日（水）8：00 ～ 10：30"
+    },
     {
      "title": "2026/12/11 メンテナンス 【Web伝票作成サービス】システムメンテナンスに伴うサービス停止について",
      "url": "https://www.33bank.co.jp/news/oshirase20261211.html",
@@ -809,9 +859,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 5,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "raw_count": 6,
+    "kept_count": 3,
+    "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -821,7 +871,7 @@
      {
       "url": "https://www.33bank.co.jp/",
       "ok": true,
-      "raw": 5,
+      "raw": 6,
       "parser": "link_list"
      }
     ]
@@ -1139,6 +1189,16 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026/12/11 お知らせ インターネットバンキングにおける夜間の臨時メンテナンスについて",
+     "url": "https://www.hokkokubank.co.jp/other/news/2026/20261211.html",
+     "date": "2026-12-11",
+     "posted_date": "2026-12-11",
+     "event_date": "2026-12-11",
+     "services": [
+      "アプリ"
+     ]
+    },
+    {
      "title": "2026/10/19 お知らせ 新システムへの移行に伴うサービス休止について (311KB)",
      "url": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261019.pdf",
      "date": "2026-12-30",
@@ -1165,8 +1225,8 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 4,
-    "kept_count": 2,
+    "raw_count": 5,
+    "kept_count": 3,
     "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
@@ -1177,7 +1237,7 @@
      {
       "url": "https://www.hokkokubank.co.jp/other/news/",
       "ok": true,
-      "raw": 4,
+      "raw": 5,
       "parser": "link_list"
      }
     ]
