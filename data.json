@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:54:27.273194+09:00",
+ "updated": "2026-12-13T09:43:59.404251+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -281,23 +281,12 @@
    "regular": "1・4・7・10月の最終火曜 1:00–6:00（全体）／日曜未明に一部機能停止あり",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "FXサービスの停止のお知らせ（12月12日）",
-     "url": "https://www.paypay-bank.co.jp/news/2026/1208.html",
-     "date": "2026-12-12",
-     "posted_date": null,
-     "event_date": "2026-12-12",
-     "services": [
-      "アプリ"
-     ]
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
+    "status": "all_past",
     "raw_count": 4,
-    "kept_count": 1,
-    "dropped_past": 3,
+    "kept_count": 0,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -368,15 +357,15 @@
     {
      "title": "じぶん銀行FX メンテナンス日時 2026年12月12日（土）6：50 ～ 15：00 じぶん銀行FXのシステムメンテナンス時間を通常よりも延長し、サービスを停止いたします。 ※ 終了時間は前後する場合があります。あらかじめご了承ください。",
      "url": "https://www.jibunbank.co.jp/maintenance/",
-     "date": "2026-12-12",
+     "date": "2026-12-14",
      "posted_date": null,
-     "event_date": "2026-12-12",
+     "event_date": "2026-12-14",
      "services": [
       "ATM",
       "振込",
       "アプリ"
      ],
-     "period": "2026年12月12日（土）21：00～2026年12月13日（日）7：00"
+     "period": "2026年12月14日（月）1：30 ～ 7：00"
     }
    ],
    "diag": {
@@ -388,7 +377,7 @@
     "parsers": [
      "text_block"
     ],
-    "latest_seen": "2026-12-12",
+    "latest_seen": "2026-12-14",
     "sources": [
      {
       "url": "https://www.jibunbank.co.jp/maintenance/",
@@ -655,16 +644,6 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "2026年12月11日 お知らせ 一部個人向けローンの夜間Webサービス休止について",
-     "url": "https://www.aichibank.co.jp/important_infomation/details/261211_02.html",
-     "date": "2026-12-11",
-     "posted_date": "2026-12-11",
-     "event_date": "2026-12-12",
-     "services": [
-      "アプリ"
-     ]
-    },
-    {
      "title": "2026年12月07日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
      "url": "https://www.aichibank.co.jp/important_infomation/details/261207.html",
      "date": "2026-12-11",
@@ -679,8 +658,8 @@
    "diag": {
     "status": "ok",
     "raw_count": 8,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -753,14 +732,6 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "2026年12月11日 お知らせ 「百五多目的ローンWeb完結型」の夜間システムメンテナンスについて",
-     "url": "https://www.hyakugo.co.jp/whats_new/20261211_03.html",
-     "date": "2026-12-11",
-     "posted_date": "2026-12-11",
-     "event_date": "2026-12-12",
-     "services": []
-    },
-    {
      "title": "2026年12月11日 お知らせ 「105スマホ投信」投信口座開設・投信取引機能の臨時停止について",
      "url": "https://www.hyakugo.co.jp/whats_new/20261211_01.html",
      "date": "2026-12-14",
@@ -787,8 +758,8 @@
    "diag": {
     "status": "ok",
     "raw_count": 17,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
