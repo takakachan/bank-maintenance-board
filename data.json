@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:19:16.080111+09:00",
+ "updated": "2026-12-14T18:24:57.712046+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -281,17 +281,29 @@
    "regular": "1・4・7・10月の最終火曜 1:00–6:00（全体）／日曜未明に一部機能停止あり",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "FXサービスの停止のお知らせ（12月19日）",
+     "url": "https://www.paypay-bank.co.jp/news/2026/1214-02.html",
+     "date": "2026-12-19",
+     "posted_date": null,
+     "event_date": "2026-12-19",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月19日（土曜日）11時～15時"
+    }
+   ],
    "diag": {
-    "status": "all_past",
+    "status": "ok",
     "raw_count": 4,
-    "kept_count": 0,
-    "dropped_past": 4,
+    "kept_count": 1,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-12",
+    "latest_seen": "2026-12-19",
     "sources": [
      {
       "url": "https://www.paypay-bank.co.jp/news/index.html",
@@ -410,38 +422,16 @@
       "アプリ"
      ],
      "period": "2026年12月15日（火）23:45～12月16日（水）4:00"
-    },
-    {
-     "title": "2026.12.09 システムメンテナンスに伴う、イオン銀行カードローンお申込みサービス停止のお知らせ（12月14日（月））",
-     "url": "https://www.aeonbank.co.jp/news/2026/1207_01/",
-     "date": "2026-12-14",
-     "posted_date": "2026-12-09",
-     "event_date": "2026-12-14",
-     "services": [
-      "カード"
-     ]
-    },
-    {
-     "title": "2026.12.02 システムメンテナンスに伴う、サービス停止のお知らせ（12月14日（月）1:30～7:00）",
-     "url": "https://www.aeonbank.co.jp/news/2026/1202_01/",
-     "date": "2026-12-14",
-     "posted_date": "2026-12-02",
-     "event_date": "2026-12-14",
-     "services": [
-      "ATM",
-      "振込",
-      "アプリ"
-     ]
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 46,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "raw_count": 2,
+    "kept_count": 1,
+    "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
-     "link_list",
+     "none",
      "text_block"
     ],
     "latest_seen": "2026-12-15",
@@ -455,8 +445,8 @@
      {
       "url": "https://www.aeonbank.co.jp/news/",
       "ok": true,
-      "raw": 44,
-      "parser": "link_list"
+      "raw": 0,
+      "parser": "none"
      }
     ]
    }
