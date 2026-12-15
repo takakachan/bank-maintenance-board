@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:24:57.712046+09:00",
+ "updated": "2026-12-15T14:53:33.868059+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -980,22 +980,31 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "2026年12月15日 「住宅ローン正式審査WEB申込」のシステムメンテナンスのお知らせ",
+     "url": "https://www.gunmabank.co.jp/info/gbnotice/gbnotice20261215.html",
+     "date": "2026-12-15",
+     "posted_date": "2026-12-15",
+     "event_date": "2026-12-15",
+     "services": []
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 2,
-    "kept_count": 0,
+    "status": "ok",
+    "raw_count": 3,
+    "kept_count": 1,
     "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-10-09",
+    "latest_seen": "2026-12-15",
     "sources": [
      {
       "url": "https://www.gunmabank.co.jp/info/gbnotice/",
       "ok": true,
-      "raw": 2,
+      "raw": 3,
       "parser": "link_list"
      }
     ]
@@ -1043,9 +1052,9 @@
    "items": [],
    "diag": {
     "status": "all_past",
-    "raw_count": 2,
+    "raw_count": 1,
     "kept_count": 0,
-    "dropped_past": 2,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -1055,7 +1064,7 @@
      {
       "url": "https://www.dhbk.co.jp/information/",
       "ok": true,
-      "raw": 2,
+      "raw": 1,
       "parser": "link_list"
      }
     ]
