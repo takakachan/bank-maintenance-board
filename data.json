@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:53:33.868059+09:00",
+ "updated": "2026-12-16T00:19:41.012064+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -234,6 +234,17 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "12月15日(火)17:00 〜 1月31日(日)23:59 WEBサイト・アプリ 一部のクラウド会計ソフト、家計簿サービス等との口座情報連携サービス ※なお、本メンテナンスは、API接続に関する安全性を確認するために実施するものであり、不",
+     "url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
+     "date": "2026-12-19",
+     "posted_date": null,
+     "event_date": "2026-12-19",
+     "services": [
+      "アプリ"
+     ],
+     "period": "12月19日(土) 6:00 〜 12月19日(土)16:00"
+    },
+    {
      "title": "振込サービスにかかるメンテナンスのご案内",
      "url": "https://www.netbk.co.jp/contents/company/info/2026/1125_006662.html",
      "date": "2026-12-19",
@@ -247,21 +258,21 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 14,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 15,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list",
-     "none"
+     "text_block"
     ],
     "latest_seen": "2026-12-19",
     "sources": [
      {
       "url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
       "ok": true,
-      "raw": 0,
-      "parser": "none"
+      "raw": 1,
+      "parser": "text_block"
      },
      {
       "url": "https://www.netbk.co.jp/contents/company/info/",
@@ -986,7 +997,7 @@
      "url": "https://www.gunmabank.co.jp/info/gbnotice/gbnotice20261215.html",
      "date": "2026-12-15",
      "posted_date": "2026-12-15",
-     "event_date": "2026-12-15",
+     "event_date": "2026-12-22",
      "services": []
     }
    ],
