@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:27:53.038267+09:00",
+ "updated": "2026-12-17T04:13:07.344145+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -634,16 +634,6 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "2026年12月16日 お知らせ 個人向けローンのWeb申込受付の一部停止について",
-     "url": "https://www.aichibank.co.jp/important_infomation/details/261216_02.html",
-     "date": "2026-12-16",
-     "posted_date": "2026-12-16",
-     "event_date": "2026-12-16",
-     "services": [
-      "カード"
-     ]
-    },
-    {
      "title": "2026年12月07日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
      "url": "https://www.aichibank.co.jp/important_infomation/details/261207.html",
      "date": "2026-12-17",
@@ -658,8 +648,8 @@
    "diag": {
     "status": "ok",
     "raw_count": 9,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
