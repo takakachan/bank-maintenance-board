@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:19:41.012064+09:00",
+ "updated": "2026-12-16T12:59:37.835366+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -424,15 +424,15 @@
     {
      "title": "外貨預金の一部サービス 外貨普通預金のお預入れ、払戻し 外貨定期預金のお預入れ、中途解約 2026年12月25日（金）7:01～8:59 15:00～23:58 ※ お取引をご利用できますが、海外市場休止の影響で市場参加者が少なくなることが",
      "url": "https://www.aeonbank.co.jp/maintenance/",
-     "date": "2026-12-15",
+     "date": "2026-12-25",
      "posted_date": null,
-     "event_date": "2026-12-15",
+     "event_date": "2026-12-25",
      "services": [
       "ATM",
       "振込",
       "アプリ"
      ],
-     "period": "2026年12月15日（火）23:45～12月16日（水）4:00"
+     "period": "2026年12月25日（金）7:01～8:59"
     }
    ],
    "diag": {
@@ -445,7 +445,7 @@
      "none",
      "text_block"
     ],
-    "latest_seen": "2026-12-15",
+    "latest_seen": "2026-12-25",
     "sources": [
      {
       "url": "https://www.aeonbank.co.jp/maintenance/",
@@ -720,47 +720,23 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "2026年12月11日 お知らせ 「105スマホ投信」投信口座開設・投信取引機能の臨時停止について",
-     "url": "https://www.hyakugo.co.jp/whats_new/20261211_01.html",
-     "date": "2027-01-02",
-     "posted_date": "2026-12-11",
-     "event_date": "2027-01-02",
-     "services": [
-      "アプリ",
-      "投信"
-     ],
-     "period": "2027年1月2日（土）22:00 ～ 2027年1月3日（日）8:00"
-    },
-    {
-     "title": "2026年12月11日 お知らせ 個人向けインターネットバンキングのサービス臨時停止のお知らせ",
-     "url": "https://www.hyakugo.co.jp/whats_new/20261211_02.html",
-     "date": "2026-12-16",
-     "posted_date": "2026-12-11",
-     "event_date": "2026-12-16",
-     "services": [
-      "アプリ"
-     ],
-     "period": "2026年12月16日（水）0:00 ～ 7:00"
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
-    "raw_count": 17,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "status": "no_notice",
+    "raw_count": 0,
+    "kept_count": 0,
+    "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
-     "link_list"
+     "none"
     ],
-    "latest_seen": "2027-01-02",
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.hyakugo.co.jp/whats_new/",
       "ok": true,
-      "raw": 17,
-      "parser": "link_list"
+      "raw": 0,
+      "parser": "none"
      }
     ]
    }
@@ -784,41 +760,23 @@
      "services": [
       "ATM"
      ]
-    },
-    {
-     "title": "2026/12/11 メンテナンス ホームページのシステムメンテナンス実施について",
-     "url": "https://www.33bank.co.jp/news/oshirase20261211_2.html",
-     "date": "2026-12-16",
-     "posted_date": "2026-12-11",
-     "event_date": "2026-12-16",
-     "services": [],
-     "period": "2026年12月16日（水）8：00 ～ 10：30"
-    },
-    {
-     "title": "2026/12/11 メンテナンス 【Web伝票作成サービス】システムメンテナンスに伴うサービス停止について",
-     "url": "https://www.33bank.co.jp/news/oshirase20261211.html",
-     "date": "2026-12-16",
-     "posted_date": "2026-12-11",
-     "event_date": "2026-12-16",
-     "services": [],
-     "period": "2026年12月16日（水） 7:30～9:00"
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 6,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "raw_count": 5,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-16",
+    "latest_seen": "2026-12-14",
     "sources": [
      {
       "url": "https://www.33bank.co.jp/",
       "ok": true,
-      "raw": 6,
+      "raw": 5,
       "parser": "link_list"
      }
     ]
@@ -923,6 +881,17 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "【重要】ちばぎんアプリのシステムメンテナンスのお知らせ（サービス臨時休止）",
+     "url": "https://www.chibabank.co.jp/notices/notices20261215_01",
+     "date": "2026-12-31",
+     "posted_date": "2026-12-15",
+     "event_date": "2026-12-31",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月31日（木）0:00～2027年1月1日（金）24:00"
+    },
+    {
      "title": "【重要】個人WEB口座開設サービス より安全な本人確認方法への変更およびシステムメンテナンスのお知らせ",
      "url": "https://www.chibabank.co.jp/notices/notices20261130_01",
      "date": "2026-12-18",
@@ -934,19 +903,19 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 1,
-    "kept_count": 1,
+    "raw_count": 2,
+    "kept_count": 2,
     "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
      "sitemap"
     ],
-    "latest_seen": "2026-12-18",
+    "latest_seen": "2026-12-31",
     "sources": [
      {
       "url": "https://www.chibabank.co.jp/sitemap/www.chibabank.co.jp/sitemap_notices_0.xml",
       "ok": true,
-      "raw": 1,
+      "raw": 2,
       "parser": "sitemap"
      }
     ]
