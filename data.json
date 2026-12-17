@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:13:07.344145+09:00",
+ "updated": "2026-12-17T10:44:08.298472+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -108,6 +108,18 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "ゆうちょダイレクト等の投資信託取引画面の一部変更およびシステムメンテナンスのお知らせ",
+     "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002543.html",
+     "date": "2027-01-01",
+     "posted_date": null,
+     "event_date": "2027-01-01",
+     "services": [
+      "アプリ",
+      "投信"
+     ],
+     "period": "2027年1月1日（金）3:15～3:25ごろ"
+    },
+    {
      "title": "振込（他の金融機関口座への送金）の休止予定のお知らせ",
      "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002518.html",
      "date": "2027-01-08",
@@ -121,9 +133,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 42,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 43,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -133,7 +145,7 @@
      {
       "url": "https://www.jp-bank.japanpost.jp/news/2026/news_2026.html",
       "ok": true,
-      "raw": 42,
+      "raw": 43,
       "parser": "link_list"
      }
     ]
@@ -676,25 +688,26 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "当行ホームページのメンテナンスに伴う一時停止のお知らせ 別ウィンドウでPDFを開きます",
-     "url": "https://www.meigin.com/important/files/20261211_oshirase.pdf",
-     "date": "2026-12-16",
+     "title": "ホームページにおける一部サービスの一時停止について 別ウィンドウでPDFを開きます",
+     "url": "https://www.meigin.com/important/files/20261217_oshirase.pdf",
+     "date": "2026-12-17",
      "posted_date": null,
-     "event_date": "2026-12-16",
-     "services": [],
-     "period": "2026 年 12 月 16 日（水）21:00 ～ 2026 年 12 月 17 日（木）5:00"
+     "event_date": "2026-12-17",
+     "services": [
+      "投信"
+     ]
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 1,
+    "raw_count": 2,
     "kept_count": 1,
-    "dropped_past": 0,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-16",
+    "latest_seen": "2026-12-17",
     "sources": [
      {
       "url": "https://www.meigin.com/kojin/bankstage/news/",
@@ -705,7 +718,7 @@
      {
       "url": "https://www.meigin.com/",
       "ok": true,
-      "raw": 1,
+      "raw": 2,
       "parser": "link_list"
      }
     ]
