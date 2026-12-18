@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:29:31.976900+09:00",
+ "updated": "2026-12-18T09:20:10.527418+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -133,7 +133,7 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 44,
+    "raw_count": 46,
     "kept_count": 2,
     "dropped_past": 3,
     "dropped_undated": 0,
@@ -145,7 +145,7 @@
      {
       "url": "https://www.jp-bank.japanpost.jp/news/2026/news_2026.html",
       "ok": true,
-      "raw": 44,
+      "raw": 46,
       "parser": "link_list"
      }
     ]
@@ -369,7 +369,7 @@
       "振込",
       "アプリ"
      ],
-     "period": "2026年12月17日（木）午後10:45頃～12月18日（金）午前7:00"
+     "period": "2026年12月17日～12月18日"
     }
    ],
    "diag": {
@@ -590,12 +590,13 @@
    "fetch_ok": true,
    "items": [],
    "diag": {
-    "status": "no_notice",
-    "raw_count": 0,
+    "status": "all_past",
+    "raw_count": 1,
     "kept_count": 0,
     "dropped_past": 0,
-    "dropped_undated": 0,
+    "dropped_undated": 1,
     "parsers": [
+     "link_list",
      "none"
     ],
     "latest_seen": null,
@@ -603,8 +604,8 @@
      {
       "url": "https://www.juroku.co.jp/oshirase_personal/",
       "ok": true,
-      "raw": 0,
-      "parser": "none"
+      "raw": 1,
+      "parser": "link_list"
      },
      {
       "url": "https://www.16fg.co.jp/news/16bank/",
@@ -658,13 +659,13 @@
     {
      "title": "2026年12月07日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
      "url": "https://www.aichibank.co.jp/important_infomation/details/261207.html",
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "posted_date": "2026-12-07",
-     "event_date": "2026-12-17",
+     "event_date": "2026-12-18",
      "services": [
       "ATM"
      ],
-     "period": "2026年12月17日（木）18時～2026年12月18日（金）8時"
+     "period": "2026年12月18日（金）15時～2026年12月21日（月）8時"
     }
    ],
    "diag": {
@@ -676,7 +677,7 @@
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-17",
+    "latest_seen": "2026-12-18",
     "sources": [
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
@@ -696,17 +697,28 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "システムメンテナンスにともなう一部サービスの一時停止について 別ウィンドウでPDFを開きます",
+     "url": "https://www.meigin.com/important/files/20261218_oshirase_1.pdf",
+     "date": "2026-12-18",
+     "posted_date": null,
+     "event_date": "2026-12-18",
+     "services": [
+      "投信"
+     ]
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 2,
-    "kept_count": 0,
-    "dropped_past": 2,
+    "status": "ok",
+    "raw_count": 1,
+    "kept_count": 1,
+    "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-11",
+    "latest_seen": "2026-12-18",
     "sources": [
      {
       "url": "https://www.meigin.com/kojin/bankstage/news/",
@@ -717,7 +729,7 @@
      {
       "url": "https://www.meigin.com/",
       "ok": true,
-      "raw": 2,
+      "raw": 1,
       "parser": "link_list"
      }
     ]
@@ -839,15 +851,6 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "システムメンテナンスに伴う一部サービスの一時休止について（12月17日～18日）",
-     "url": "https://www.shizuokabank.co.jp/notice/detail/20261217_rPG/",
-     "date": "2026-12-17",
-     "posted_date": "2026-12-17",
-     "event_date": "2026-12-17",
-     "services": [],
-     "period": "2026年12月17日（木）22:00 ～ 12月18日（金）8:00"
-    },
-    {
      "title": "反復利用型マイカーローンの極度額変更の申込一時停止のお知らせ",
      "url": "https://www.shizuokabank.co.jp/notice/detail/20261202_RuJ/",
      "date": "2026-12-16",
@@ -871,9 +874,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 8,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "raw_count": 7,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "json"
@@ -883,7 +886,7 @@
      {
       "url": "https://www.shizuokabank.co.jp/common/components/info.json",
       "ok": true,
-      "raw": 8,
+      "raw": 7,
       "parser": "json"
      }
     ]
@@ -909,21 +912,12 @@
       "アプリ"
      ],
      "period": "2026年12月31日（木）0:00～2027年1月1日（金）24:00"
-    },
-    {
-     "title": "【重要】個人WEB口座開設サービス より安全な本人確認方法への変更およびシステムメンテナンスのお知らせ",
-     "url": "https://www.chibabank.co.jp/notices/notices20261130_01",
-     "date": "2026-12-18",
-     "posted_date": "2026-11-30",
-     "event_date": "2026-12-18",
-     "services": [],
-     "period": "2026年12月18日（金） 3：00～6：00"
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 2,
-    "kept_count": 2,
+    "raw_count": 1,
+    "kept_count": 1,
     "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
@@ -934,7 +928,7 @@
      {
       "url": "https://www.chibabank.co.jp/sitemap/www.chibabank.co.jp/sitemap_notices_0.xml",
       "ok": true,
-      "raw": 2,
+      "raw": 1,
       "parser": "sitemap"
      }
     ]
@@ -1163,22 +1157,12 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "2026年12月17日 【重要】一部システムの緊急メンテナンスを実施いたします。（2026年12月17日 17：00）",
-     "url": "https://www.fukuibank.co.jp/info/docs/php20261217.html",
-     "date": "2026-12-17",
-     "posted_date": "2026-12-17",
-     "event_date": "2026-12-17",
-     "services": [],
-     "period": "2026年12月17日（木）19：00～ 2026年12月18日（金）8：55"
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
+    "status": "all_past",
     "raw_count": 15,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "kept_count": 0,
+    "dropped_past": 5,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
